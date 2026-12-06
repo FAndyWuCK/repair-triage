@@ -1,0 +1,28 @@
+{
+  "text": "Switch 掉水裡，開不了機",
+  "triage": {
+    "device": "Switch",
+    "fault_type": "進水",
+    "urgency": "高",
+    "missing_info": [
+      "接觸液體多久",
+      "有沒有充電或開機"
+    ],
+    "safety_risk": false,
+    "needs_review": false
+  },
+  "fallback": false,
+  "tool_queries": [
+    "Switch 掉水裡，開不了機"
+  ],
+  "notes_used": [
+    "手機進水：第一件事不要嘗試開機或充電，與客戶溝通徵求檢測同意後馬上拆開並去除內部進水問題。",
+    "桌機開不了機：先確認是否有過電，優先檢查電源。",
+    "筆電開不了機（也就是按開機鍵完全沒反應、無法開機、打不開機）：先確認變壓器和電池，再做最小開機測試。"
+  ],
+  "draft": "您好，已收到。請問Switch接觸液體多久？有沒有試過充電或開機？\n\n【提醒】請先不要開機或充電，避免損壞擴大。",
+  "draft_problems": [],
+  "status": "待覆核",
+  "created": "2026-12-06 22:24:39",
+  "id": 1
+}

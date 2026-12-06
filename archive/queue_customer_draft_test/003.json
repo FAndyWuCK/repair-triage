@@ -1,0 +1,21 @@
+{
+  "text": "我電腦很慢",
+  "triage": {
+    "device": "未提",
+    "fault_type": "其他",
+    "urgency": "中",
+    "missing_info": [
+      "是筆電還是桌機"
+    ],
+    "safety_risk": false,
+    "needs_review": false
+  },
+  "fallback": false,
+  "tool_queries": [],
+  "notes_used": [],
+  "draft": "已收到。請問是筆電還是桌機？",
+  "draft_problems": [],
+  "status": "待覆核",
+  "created": "2026-12-06 22:24:43",
+  "id": 3
+}

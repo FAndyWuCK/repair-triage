@@ -1,0 +1,21 @@
+{
+  "text": "你好，我想問你們營業到幾點？",
+  "triage": {
+    "device": "未提",
+    "fault_type": "其他",
+    "urgency": "待人工判斷",
+    "missing_info": [
+      "請問您需要什麼樣的服務？"
+    ],
+    "safety_risk": false,
+    "needs_review": false
+  },
+  "fallback": false,
+  "tool_queries": [],
+  "notes_used": [],
+  "draft": "您好，已收到。請問您需要什麼樣的服務？",
+  "draft_problems": [],
+  "status": "待覆核",
+  "created": "2026-12-06 22:24:47",
+  "id": 5
+}
